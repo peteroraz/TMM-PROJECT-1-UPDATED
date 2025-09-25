@@ -1,0 +1,5 @@
+{
+  "name": "AI Career Pathfinder",
+  "description": "An intelligent assessment platform that analyzes user responses to a detailed questionnaire to recommend the top 3 most suitable tech career paths, complete with personalized 90-day learning plans and entrepreneurial alternatives.",
+  "requestFramePermissions": []
+}
